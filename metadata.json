@@ -1,0 +1,5 @@
+{
+  "name": "LiveSport Central",
+  "description": "A high-performance sports streaming dashboard featuring live match tracking, category filtering, and high-definition embedded streams for global sporting events.",
+  "requestFramePermissions": []
+}
